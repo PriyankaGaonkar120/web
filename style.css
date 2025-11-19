@@ -1,0 +1,137 @@
+/* Reset some default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Define root variables for easy theming */
+:root {
+    --primary-color: #3498db;
+    --secondary-color: #2ecc71;
+    --font-stack: 'Arial', sans-serif;
+}
+
+/* Apply general styles */
+body {
+    font-family: var(--font-stack);
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Utility classes */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+html, body {
+    overflow-x: hidden;
+    height: auto;
+}
+
+#main{
+    position: relative;
+    overflow: hidden;
+
+}
+@font-face {
+    font-family: a;
+    src: url(./jost-variable.ttf);
+}
+@font-face {
+    font-family: c;
+    src: url(./KFO1CnqEu92Fr1MmEU9fBBc4\ \(1\).ttf);
+}
+@font-face {
+    font-family: a;
+    src: url(./KFOmCnqEu92Fr1Mu4mxK\ \(1\).ttf);
+}
+#page1{
+    height: 100vh;
+    width: 100vw;
+    /*background-color: red;*/
+    position: relative;
+}
+#page1>video
+{
+    height: 100%;
+    object-fit: cover;
+    width: 100%;
+}
+#page1>nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 30px;
+    position: absolute;
+    height: 15vh;
+    width: 100vw;
+    /*background-color: #2ecc71;*/
+}
+#page1>nav>img{
+    width: 9%;
+    margin-top: -1.7vw;
+}
+#right-nav>button{
+    padding: 10px 20px;
+    border-radius:50px ;
+    border: 1px solid white;
+    color: white;
+    font-family: a;
+    font-size: 15px;
+}
+#bottompage1{
+    position: absolute;
+    bottom: 5%;
+    height: 60vh;
+    width: 50vw;
+    /*background-color: red;*/
+    left: 15%;
+}
+#bottompage1>h1{
+    font-family: a;
+    font-size: 5vw;
+    font-weight: 100;
+    line-height: 1;
+    color: white;
+}
+.inner{
+    position: absolute;
+    bottom: 0%;
+    height: 40%;
+    width: 100%;
+    /*background-color: #2ecc71;*/
+    font-size: 100;
+    font-weight: 100;
+}
+.inner{
+    font-family: a;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 30px;
+}
+.inner>button{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 50px;
+    color: #4a7fd4;
+    background-color: #f4f4f4;
+    font-weight: 800;
+    font-family: 'Courier New', Courier, monospace;
+}
+.inner>h4{
+    font-weight: 100;
+    font-size: 3vh;
+    color: white;
+}
+#page2{
+    height: 100vh;
+    width: 100vw;
+    background-color: red;
+    position: relative;
+}
+
